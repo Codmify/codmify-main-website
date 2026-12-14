@@ -89,6 +89,13 @@ export const testimonials = [
 ];
 export const ourProjects: PortfolioProject[] = [
   {
+    title: "Codmify Turf",
+    desc: "Codmify Turf is a multi-venue football platform where players discover and book match slots online, and venues manage fixtures, sell tickets and check players in with QR passes.",
+    additionalDesc: "The platform also helps players find nearby pitches, join games and build their football community, while venue teams run matchday operations from a dedicated workspace.",
+    image: "/projects/codmify-turf.png",
+    url: "https://turf.codmify.com/",
+  },
+  {
     title: "Ekawe",
     desc: "Ekawe is a premium academic marketplace that connects creators and readers with verified educational resources. The platform helps creators publish their work while giving learners and institutions a trusted place to discover academic materials.",
     additionalDesc: "",
